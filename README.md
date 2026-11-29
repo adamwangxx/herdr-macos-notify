@@ -2,9 +2,11 @@
 
 A [Herdr](https://herdr.dev) mod that forwards Herdr agent alerts (`blocked`, `done`) and app notifications to macOS Notification Center via `terminal-notifier` (with zero-dependency `osascript` fallback), supporting click-to-activate and click-to-focus pane.
 
+![herdr-macos-notify preview](preview.png)
+
 ## Install in Herdr
 
-Copy this prompt to your coding agent inside Herdr (after pushing to GitHub with the `herdr-mod` topic):
+Copy this prompt to your coding agent inside Herdr:
 
 ```text
 Read ~/.config/herdr-app/AGENTS.md, then add this mod: herdr.dev/mods/adamwangxx/herdr-macos-notify
