@@ -1,3 +1,11 @@
 {
-  "place": "none"
+  "place": "none",
+  "settings": {
+    "alerts": {
+      "blocked": true,
+      "done": true
+    },
+    "summary": true,
+    "badge": true
+  }
 }
