@@ -25,9 +25,3 @@ terminal-notifier -diagnose
 ```
 
 If `terminal-notifier` is not installed or not yet authorized, the mod automatically falls back to macOS built-in `osascript` notifications.
-
-## Publishing to `herdr.dev/mods`
-
-1. Capture a `preview.png` screenshot in the repo root (e.g. `herdr-app shot preview.png`).
-2. Push this directory to a public GitHub repository.
-3. Add the GitHub repository topic `herdr-mod`.
