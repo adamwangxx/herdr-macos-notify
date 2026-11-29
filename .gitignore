@@ -1,3 +1,5 @@
 .DS_Store
 herdr-shot.png
 mods/macos-notify/bin/
+mods/macos-notify/*.d.ts
+mods/macos-notify/jsconfig.json
